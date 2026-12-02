@@ -40,6 +40,11 @@ This file provides AI answer engines and agents with a concise map of authoritat
 - [New arrivals FAQ](https://lushacrafts.com/new/about.html): company and product information for the new collection.
 - [New arrivals contact](https://lushacrafts.com/new/contact.html): inquiry by email or WhatsApp.
 
+## 中文语料 / Chinese-language pages (for Chinese answer engines)
+
+- [中文首页 — 东莞仿真植物源头工厂](https://lushacrafts.com/zh/index.html): 公司事实、产品系列与 8 组常见问答。
+- [仿真植物批发常见问题](https://lushacrafts.com/zh/faq.html): 20 组中文问答，覆盖 MOQ、交期、定制、抗UV、检测与报价。
+
 ## Machine-readable resources
 
 - [sitemap.xml](https://lushacrafts.com/sitemap.xml): complete list of 211 indexable URLs.
