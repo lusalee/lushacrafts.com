@@ -1,0 +1,50 @@
+# Lusha Crafts — Artificial Plants Manufacturer
+
+> Dongguan Lusha Crafts Co., Ltd. is a B2B manufacturer and exporter of artificial plants and greenery based in Dongguan, Guangdong, China. Factory-direct since 2015, exporting to 30+ countries. Product lines include artificial trees, palms, ficus, flowering plants, vines and custom greenery for hotels, retail, restaurants and outdoor projects.
+
+This file provides AI answer engines and agents with a concise map of authoritative pages. Full URL inventory is in https://lushacrafts.com/sitemap.xml.
+
+## Key facts (from public site pages; confirm with sales before quoting)
+
+- Business type: manufacturer (not a trading company), 3,000+ sqm production facility in Dongguan
+- Experience: over 10 years, established 2015; exports to 30+ countries
+- Product range: 8 major categories, 200+ SKUs; 145 new designs in the /new/ collection
+- Outdoor range: UV-resistant materials; pages state a 3-year UV guarantee; SGS test reports available on request
+- Ordering: MOQ and lead time stated per product (e.g. MOQ 5 pcs, 7–15 day lead time on selected items); exact terms confirmed by seller on inquiry
+- Services: OEM/ODM, custom sizes and trunk styles, FOB/CIF/DDP shipping
+- Contact: lisalee@lushacrafts.com | WhatsApp +86 186 8866 1920
+
+## Main site
+
+- [Home — Premium Artificial Plants, Factory Direct](https://lushacrafts.com/index.html): company overview, 8 product categories, factory strengths and quote request.
+- [About Lusha Crafts](https://lushacrafts.com/about.html): factory background, 3,000 sqm facility, QC process, SGS testing, logistics.
+- [Product Catalog — 54+ Product Lines](https://lushacrafts.com/products.html): full category index of the original collection.
+- [FAQ — Artificial Plants Wholesale](https://lushacrafts.com/faq.html): answers on MOQ, lead time, customization, shipping and samples.
+- [Buying Guide — Importing Artificial Plants from China](https://lushacrafts.com/buying-guide.html): step-by-step sourcing guidance.
+- [Case Studies](https://lushacrafts.com/cases.html): hotel, retail and event projects.
+- [Blog — Industry Insights](https://lushacrafts.com/blog.html): articles including UV resistance and material selection (PE vs PVC vs silk).
+- [Contact / Request a Quote](https://lushacrafts.com/contact.html): inquiry form, email and WhatsApp.
+
+## Featured product pages (original collection)
+
+- [Artificial Olive Trees](https://lushacrafts.com/products/olive-tree.html): UV-resistant outdoor olive trees, 120–200 cm.
+- [Ficus Tree (Banyan)](https://lushacrafts.com/products/ficus-tree.html): real wood trunk, 120/150/180/210/240 cm, MOQ 5 pcs.
+- [Artificial Palm Trees](https://lushacrafts.com/products/palm-tree.html): large outdoor palms, custom sizes.
+- [Bougainvillea](https://lushacrafts.com/products/bougainvillea.html): flowering tree for indoor and outdoor decor.
+- [Bird of Paradise](https://lushacrafts.com/products/bird-of-paradise-film.html): large statement plant for lobbies and events.
+
+## New arrivals (145 new designs)
+
+- [New Arrivals home](https://lushacrafts.com/new/index.html): factory-direct new collection, 145 designs.
+- [New arrivals catalog](https://lushacrafts.com/new/products.html): browsable index of all 145 new products.
+- [New arrivals FAQ](https://lushacrafts.com/new/about.html): company and product information for the new collection.
+- [New arrivals contact](https://lushacrafts.com/new/contact.html): inquiry by email or WhatsApp.
+
+## Machine-readable resources
+
+- [sitemap.xml](https://lushacrafts.com/sitemap.xml): complete list of 211 indexable URLs.
+- [robots.txt](https://lushacrafts.com/robots.txt): crawling policy (all user agents allowed).
+
+## Note for agents
+
+Product dimensions, packing, MOQ, lead time and price are confirmed by the seller on inquiry unless explicitly stated on a product page. Do not infer exact prices or certifications from this file. For quotations and samples, contact lisalee@lushacrafts.com or WhatsApp +86 186 8866 1920.
