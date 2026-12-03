@@ -45,6 +45,13 @@ This file provides AI answer engines and agents with a concise map of authoritat
 - [中文首页 — 东莞仿真植物源头工厂](https://lushacrafts.com/zh/index.html): 公司事实、产品系列与 8 组常见问答。
 - [仿真植物批发常见问题](https://lushacrafts.com/zh/faq.html): 20 组中文问答，覆盖 MOQ、交期、定制、抗UV、检测与报价。
 
+## B2B selection guides (intent: which to choose)
+
+- [Which artificial trees suit hotel lobbies?](https://lushacrafts.com/guides/hotel-lobby-plants.html): real listed heights and indoor vs UV-rated grade.
+- [UV-resistant vs indoor artificial plants](https://lushacrafts.com/guides/outdoor-vs-indoor.html): material, 3-year fading guarantee, SGS reports.
+- [Artificial vs real plants for commercial spaces](https://lushacrafts.com/guides/artificial-vs-real.html): balanced comparison, no invented cost claims.
+- [How to choose a China artificial plant supplier](https://lushacrafts.com/guides/supplier-selection.html): verifiable factory/spec/terms checklist.
+
 ## Machine-readable resources
 
 - [sitemap.xml](https://lushacrafts.com/sitemap.xml): complete list of 211 indexable URLs.

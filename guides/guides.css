@@ -1,0 +1,38 @@
+/* Guides — external CSS (no inline styles, safe for strict CSP) */
+* { box-sizing: border-box; }
+body { margin:0; font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  color:#22302e; background:#fff; line-height:1.65; }
+.wrap { max-width:980px; margin:0 auto; padding:20px 18px 40px; }
+.guide-nav { font-size:14px; padding:12px 14px; background:#f0f7f5;
+  border-left:4px solid #09695b; margin-bottom:24px; }
+.guide-nav a { color:#09695b; text-decoration:none; margin-right:2px; }
+.guide-nav a:hover { text-decoration:underline; }
+.guide-nav .current { font-weight:bold; color:#22302e; }
+.answer { background:#f0f7f5; border-left:4px solid #09695b; padding:16px 18px;
+  margin:0 0 22px; font-size:17px; line-height:1.7; }
+h1 { font-size:30px; line-height:1.25; margin:0 0 10px; color:#163b36; }
+h2 { font-size:21px; margin:30px 0 10px; color:#163b36; }
+h3 { font-size:17px; margin:18px 0 6px; }
+p { margin:8px 0 14px; }
+.byline { font-size:13px; color:#5d6b69; margin:0 0 18px; }
+.table-scroll { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:14px; margin:12px 0; }
+th, td { border:1px solid #d6e2e0; padding:9px 10px; text-align:left; vertical-align:top; }
+th { background:#eef5f3; color:#163b36; }
+td code { background:#f2f2f2; padding:1px 4px; font-size:12px; }
+a { color:#09695b; }
+.note { font-size:13px; color:#5d6b69; }
+details { border-bottom:1px solid #e2e8e7; padding:10px 0; }
+summary { cursor:pointer; font-weight:bold; color:#163b36; min-height:40px;
+  display:flex; align-items:center; }
+details p { margin:8px 0 4px; }
+.cta { background:#f7faf9; border:1px solid #d6e2e0; padding:16px 18px; margin-top:30px; }
+footer { border-top:1px solid #e2e8e7; margin-top:36px; padding-top:14px;
+  font-size:13px; color:#5d6b69; }
+@media (max-width:600px) {
+  .wrap { padding:14px 12px 30px; }
+  h1 { font-size:24px; }
+  h2 { font-size:19px; }
+  .guide-nav { font-size:13px; line-height:2; }
+  .answer { font-size:15px; padding:14px; }
+}
