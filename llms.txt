@@ -52,9 +52,16 @@ This file provides AI answer engines and agents with a concise map of authoritat
 - [Artificial vs real plants for commercial spaces](https://lushacrafts.com/guides/artificial-vs-real.html): balanced comparison, no invented cost claims.
 - [How to choose a China artificial plant supplier](https://lushacrafts.com/guides/supplier-selection.html): verifiable factory/spec/terms checklist.
 
+## 中文选型指南（Chinese-language selection guides）
+
+- [酒店大堂仿真树选型指南](https://lushacrafts.com/zh/guides/hotel-lobby-plants.html)
+- [户外抗UV与室内仿真植物对比](https://lushacrafts.com/zh/guides/outdoor-vs-indoor.html)
+- [仿真植物与真植物中立对比](https://lushacrafts.com/zh/guides/artificial-vs-real.html)
+- [中国仿真植物供应商核查清单](https://lushacrafts.com/zh/guides/supplier-selection.html)
+
 ## Machine-readable resources
 
-- [sitemap.xml](https://lushacrafts.com/sitemap.xml): complete list of 211 indexable URLs.
+- [sitemap.xml](https://lushacrafts.com/sitemap.xml): complete list of 221 indexable URLs.
 - [robots.txt](https://lushacrafts.com/robots.txt): crawling policy (all user agents allowed).
 
 ## Note for agents

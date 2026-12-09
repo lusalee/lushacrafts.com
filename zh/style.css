@@ -10,3 +10,20 @@ ul{padding-left:22px}li{margin:6px 0}
 .cta{margin:26px 0;padding:14px;background:#f6f9f8;border-radius:6px}.cta a{color:#0b6f5f;font-weight:600;margin-right:12px}
 .site-footer{background:#f3f7f6;color:#425451;border-top:1px solid #dbe7e3;padding:22px 0;font-size:14px}.site-footer .wrap{padding:0 20px}.site-footer a{color:#0b6f5f}
 @media(max-width:600px){h1{font-size:23px}table.facts th{white-space:normal;width:auto}.site-header nav{gap:10px}}
+
+.wa-float{
+  position:fixed; right:22px; bottom:22px; z-index:60;
+  display:inline-flex; align-items:center; gap:8px;
+  padding:13px 20px; border-radius:999px;
+  background:#25D366; color:#fff; font-weight:700; font-size:.95rem;
+  text-decoration:none; box-shadow:0 6px 18px rgba(9,42,30,.28); line-height:1;
+}
+.wa-float:hover,.wa-float:focus-visible{background:#1ebe5d;color:#fff}
+.wa-float:focus-visible{outline:3px solid #d18a14;outline-offset:3px}
+@media(max-width:520px){.wa-float{right:14px;bottom:14px;padding:11px 16px;font-size:.88rem}}
+
+/* 中文选型指南页样式 */
+.guide-nav{font-size:14px;line-height:2;color:#425451;margin:14px 0 20px}.guide-nav a{color:#0b6f5f;text-decoration:none;margin-right:6px}.guide-nav a:hover{text-decoration:underline}
+.byline{color:#5b6d68;font-size:13px;margin:8px 0 20px}
+details{border:1px solid #d7e5e1;border-radius:6px;padding:12px 14px;margin:10px 0;background:#fbfdfc}details summary{cursor:pointer;font-weight:600;color:#153f38}details p{margin:10px 0 0;color:#425451}
+.wrap main,.wrap{max-width:980px;margin:0 auto}

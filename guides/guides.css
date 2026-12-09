@@ -36,3 +36,14 @@ footer { border-top:1px solid #e2e8e7; margin-top:36px; padding-top:14px;
   .guide-nav { font-size:13px; line-height:2; }
   .answer { font-size:15px; padding:14px; }
 }
+
+.wa-float{
+  position:fixed; right:22px; bottom:22px; z-index:60;
+  display:inline-flex; align-items:center; gap:8px;
+  padding:13px 20px; border-radius:999px;
+  background:#25D366; color:#fff; font-weight:700; font-size:.95rem;
+  text-decoration:none; box-shadow:0 6px 18px rgba(9,42,30,.28); line-height:1;
+}
+.wa-float:hover,.wa-float:focus-visible{background:#1ebe5d;color:#fff}
+.wa-float:focus-visible{outline:3px solid #d18a14;outline-offset:3px}
+@media(max-width:520px){.wa-float{right:14px;bottom:14px;padding:11px 16px;font-size:.88rem}}
